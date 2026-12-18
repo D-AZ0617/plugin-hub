@@ -1,0 +1,3 @@
+repository=https://github.com/D-AZ0617/osrs-ai-buddy.git
+commit=af0abcb76f36fa3feea21df595813d56f35e731b
+warning=This plugin submits your IP address, questions and chat history to OpenAI using your authorized ChatGPT plan. Optional Wise Old Man lookups send your character name to Wise Old Man. Account data is shared with OpenAI under separate opt-in settings. These third-party servers are not controlled or verified by RuneLite developers. A PAID ChatGPT subscription is required. The Free plan is not supported.
